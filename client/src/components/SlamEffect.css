@@ -1,0 +1,118 @@
+.slam-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  background: rgba(10, 10, 26, 0.95);
+  backdrop-filter: blur(10px);
+}
+
+.slam-particles {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.slam-title {
+  position: relative;
+  z-index: 2;
+  margin: 0;
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  font-weight: 900;
+  color: #fff;
+  text-align: center;
+  letter-spacing: 0.05em;
+}
+
+.slam-podium {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  width: min(90vw, 520px);
+  min-height: 200px;
+}
+
+.slam-rank {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+  padding: 0.85rem 1.5rem;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 24px color-mix(in srgb, var(--rank-color) 30%, transparent);
+}
+
+.slam-rank-place {
+  flex-shrink: 0;
+  width: 2.5rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.slam-rank-word {
+  flex: 1;
+  font-size: var(--rank-size);
+  font-weight: 800;
+  color: var(--rank-color);
+  text-shadow: 0 0 20px color-mix(in srgb, var(--rank-color) 50%, transparent);
+}
+
+.slam-rank-count {
+  flex-shrink: 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.45);
+  padding: 0.2rem 0.6rem;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 999px;
+}
+
+.slam-winner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+.slam-winner-glow {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  text-align: center;
+  padding: 2rem;
+}
+
+.slam-winner-label {
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.slam-winner-word {
+  font-size: clamp(3.5rem, 14vw, 9rem);
+  font-weight: 900;
+  line-height: 1.05;
+}
+
+.slam-winner-count {
+  font-size: 1.35rem;
+  color: rgba(255, 255, 255, 0.65);
+}

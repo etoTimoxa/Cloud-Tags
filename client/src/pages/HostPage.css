@@ -1,0 +1,245 @@
+.host-page {
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: linear-gradient(180deg, #f0f2f8 0%, #e4e8f2 100%);
+  padding: 1.5rem;
+}
+
+.host-container {
+  max-width: 520px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.host-header h1 {
+  margin: 0 0 0.5rem;
+  font-size: 1.5rem;
+  color: #1a1a2e;
+}
+
+.host-room-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.host-room-badge button {
+  display: flex;
+  align-items: center;
+  padding: 0.25rem;
+  border: none;
+  background: none;
+  color: #888;
+  cursor: pointer;
+}
+
+.host-copied {
+  font-size: 0.8rem;
+  color: #4ecdc4;
+}
+
+.host-section {
+  padding: 1.25rem;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.host-section h2 {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0 0 1rem;
+  font-size: 1rem;
+  color: #333;
+}
+
+.host-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.host-link-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  font-size: 0.9rem;
+}
+
+.host-link-row span:first-child {
+  flex: 1;
+  min-width: 120px;
+  color: #555;
+}
+
+.host-link-row a {
+  color: #45b7d1;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.host-link-row button {
+  padding: 0.3rem 0.6rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: #f8f9fc;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.host-qr-section {
+  text-align: center;
+}
+
+.host-qr {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.host-qr p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #777;
+}
+
+.host-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.host-form label {
+  font-size: 0.8rem;
+  color: #777;
+}
+
+.host-form input {
+  padding: 0.7rem 0.9rem;
+  border: 1px solid #dde1ea;
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+.host-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.host-live {
+  color: #4ecdc4;
+  font-weight: 600;
+}
+
+.host-offline {
+  color: #ff6b6b;
+}
+
+.host-top-preview {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  padding: 0.75rem;
+  background: #f8f9fc;
+  border-radius: 8px;
+  font-size: 0.85rem;
+}
+
+.host-top-label {
+  width: 100%;
+  font-weight: 600;
+  color: #555;
+}
+
+.host-top-item {
+  color: #333;
+}
+
+.host-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.host-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.host-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.host-btn--primary {
+  background: #4ecdc4;
+  color: #1a1a2e;
+}
+
+.host-btn--danger {
+  background: rgba(255, 107, 107, 0.12);
+  color: #e05555;
+  border: 1px solid rgba(255, 107, 107, 0.25);
+}
+
+.host-btn--slam {
+  background: linear-gradient(135deg, #f7dc6f, #ff6b6b);
+  color: #1a1a2e;
+  font-size: 1.05rem;
+  padding: 0.9rem;
+}
+
+.host-btn--delete {
+  background: transparent;
+  color: #c0392b;
+  border: 1px solid rgba(192, 57, 43, 0.35);
+}
+
+.host-hint {
+  margin: 0 0 0.75rem;
+  font-size: 0.8rem;
+  color: #999;
+  line-height: 1.4;
+}
+
+.host-status {
+  margin: 0;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #4ecdc4;
+  font-weight: 500;
+}
+
+.host-back {
+  text-align: center;
+  color: #888;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+.host-back:hover {
+  color: #555;
+}
