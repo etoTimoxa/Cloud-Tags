@@ -19,8 +19,9 @@ export function useSocket(roomId) {
     if (!roomId) return;
 
     const socket = io(SOCKET_URL, {
+      path: '/socket.io/',
       query: { roomId: roomId.toLowerCase() },
-      transports: ['websocket', 'polling'],
+      transports: ['polling', 'websocket'],
       reconnection: true,
       reconnectionAttempts: Infinity,
     });

@@ -26,6 +26,11 @@ pm2 save
 pm2 startup systemd -u root --hp /root 2>/dev/null | tail -1 | bash || true
 
 cat > /etc/nginx/sites-available/live-wordcloud << 'NGINX'
+map $http_upgrade $connection_upgrade {
+    default upgrade;
+    ''      close;
+}
+
 upstream wordcloud_backend {
     server 127.0.0.1:3000;
     keepalive 64;
@@ -38,11 +43,13 @@ server {
 
     client_max_body_size 1m;
 
-    location /socket.io/ {
+    location ~ ^/socket.io {
+        rewrite ^/socket.io$ /socket.io/ break;
+        rewrite ^/socket.io\?(.*)$ /socket.io/?$1 break;
         proxy_pass http://wordcloud_backend;
         proxy_http_version 1.1;
         proxy_set_header Upgrade $http_upgrade;
-        proxy_set_header Connection "upgrade";
+        proxy_set_header Connection $connection_upgrade;
         proxy_set_header Host $host;
         proxy_set_header X-Real-IP $remote_addr;
         proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
